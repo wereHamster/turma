@@ -9,4 +9,4 @@ allowBuilds:
 
 minimumReleaseAge: 21600
 minimumReleaseAgeExclude:
-  - "cross-spawn@7.1.0"
+  - "cross-spawn@7.1.0 || 7.1.1"
