@@ -1,7 +1,7 @@
 {
   "private": true,
   "dependencies": {
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@biscuit-auth/biscuit-wasm": "^0.6.0",
     "@vercel/functions": "^3.11.2",
     "next": "^16.4.5",
