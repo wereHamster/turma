@@ -8,5 +8,3 @@ allowBuilds:
   sharp: false
 
 minimumReleaseAge: 21600
-minimumReleaseAgeExclude:
-  - "cross-spawn@7.1.0 || 7.1.1"
